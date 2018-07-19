@@ -13,3 +13,8 @@
 * java fucntion inteface
 * Date (LocalDate, LocalDateTime)
 * nio
+
+* code
+	* clean code
+	* design pattern
+	* SOLID
