@@ -10,3 +10,24 @@ JAVA
 SPRING MSA 
 ***
 * [스프링 마이크로서비스 코딩 공작소 Spring Microservices in Action](http://www.yes24.com/Product/Goods/67473377)
+
+</br>
+
+코드의 클린함
+***
+* [Clean Code 클린 코드](http://www.yes24.com/Product/Goods/11681152?Acode=101)
+* [읽기 좋은 코드가 좋은 코드다](http://www.yes24.com/Product/Goods/6692314)
+
+
+<br>
+
+자바스크립트
+***
+* [You Don’t Know JS](http://www.yes24.com/Product/Goods/43219481)
+* [러닝 자바스크립트](http://www.yes24.com/Product/Goods/42806896?scode=032&OzSrank=1)
+
+<br>
+
+네트워크 
+***
+* [그림으로 배우는 HTTP & Network](http://www.yes24.com/Product/Goods/15894097)
