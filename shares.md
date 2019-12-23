@@ -5,3 +5,5 @@ articles
 * [jdk dynamic proxy vs cglib](https://gmun.github.io/spring/aop/2019/04/20/jdk-dynamic-proxy-and-cglib.html)
 
 * [optional 바르게 쓰자](http://homoefficio.github.io/2019/10/03/Java-Optional-%EB%B0%94%EB%A5%B4%EA%B2%8C-%EC%93%B0%EA%B8%B0/?fbclid=IwAR0WuWJfCUDUfthS2-yul-1btfXqlQ9pji02jOtHz6tWOxAHiTlYbDPfTWM)
+
+* [mysql isolation level](https://jupiny.com/2018/11/30/mysql-transaction-isolation-levels/)
